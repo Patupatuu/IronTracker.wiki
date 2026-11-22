@@ -1,0 +1,3 @@
+- Répertorier les séances de muscu avec diverses données (Charges, répétitions, repos, RPE...)
+- Importer des données via un fichier csv, un fichier Json, ou une note Samsung.
+- Générer des tableaux de suivi de la performance, pour un exercice ou une séance complète
